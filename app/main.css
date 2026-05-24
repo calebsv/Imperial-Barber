@@ -44,13 +44,57 @@ nav {
 }
 
 .hero-title {
-  font-family: 'Cinzel', serif;
+  font-family: "Cinzel", serif;
+    opacity: 0;
+    animation: fadeUp .8s ease forwards;
 }
 
 .hero-copy {
-  font-family: 'Cinzel', serif;
+  font-family: "Cinzel", serif;
+   opacity: 0;
+  animation: fadeUp .8s ease .2s forwards;
 }
 
 .hero-desc {
   font-family: "Inter", sans-serif;
+   opacity: 0;
+  animation: fadeUp .8s ease .4s forwards;
+}
+
+.btn.btn-custom {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  font-size: 16px;
+  border-radius: 8px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.btn.btn-custom:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(234, 238, 4, 0.3);
+}
+
+.btn.btn-custom:active {
+  transform: translateY(-2px) scale(0.97);
+}
+
+.hero-buttons {
+  opacity: 0;
+  animation: fadeUp .8s ease .6s forwards;
+}
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

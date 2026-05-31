@@ -1,6 +1,7 @@
 :root {
   --sol: #ffdc00;
   --off: #212123;
+  --cinza: #343A40;
 }
 @import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap");
@@ -18,8 +19,9 @@ nav {
   font-family: "Lora", serif;
 }
 .navbar-brand {
-  color: #d4af37 !important;
+  color: #ffffff !important;
   font-weight: bold;
+  padding: 0.25rem 0.75rem;
 }
 
 .nav-link {
@@ -28,7 +30,7 @@ nav {
 }
 
 .nav-link:hover {
-  color: #d4af37 !important;
+  color: var(--sol) !important;
 }
 
 #home {
@@ -47,6 +49,8 @@ nav {
   font-family: "Cinzel", serif;
     opacity: 0;
     animation: fadeUp .8s ease forwards;
+    border-bottom:2px solid var(--sol);
+    display: inline-block;
 }
 
 .hero-copy {
@@ -56,7 +60,7 @@ nav {
 }
 
 .hero-desc {
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", sans-serif !important;
    opacity: 0;
   animation: fadeUp .8s ease .4s forwards;
 }
@@ -97,4 +101,50 @@ nav {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+.sec-title {
+  font-family: "Cinzel", serif !important;
+}
+.sec-desc {
+  font-family: "Inter", sans-serif !important;
+  font-size: 15px;
+}
+.navbar-collapse {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.about {
+    background: var(--off);
+}
+
+.about-card {
+    background: var(--off);
+    border: 1px solid var(--cinza);
+    border-radius: 8px;
+    padding: 20px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+}
+
+.about-card h3 {
+    font-family: "Cinzel", serif;
+    margin-bottom: 15px;
+}
+.about-card p {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.about-icon {
+    font-size: 50px;
+    color: var(--sol);
+}
+
+.about-card:hover {
+  box-shadow: 0 10px 20px var(--cinza);
+  transform: translateY(-5px);
+  border-color: var(--sol);
 }

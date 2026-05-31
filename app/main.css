@@ -1,7 +1,7 @@
 :root {
   --sol: #ffdc00;
-  --off: #212123;
-  --cinza: #343A40;
+  --off: #131313;
+  --cinza: #222222;
 }
 @import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap");
@@ -9,6 +9,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
+body {
+  background: var(--cinza);
+}
 * {
   margin: 0;
   padding: 0;
@@ -18,15 +21,38 @@ nav {
   background: transparent;
   font-family: "Lora", serif;
 }
-.navbar-brand {
-  color: #ffffff !important;
-  font-weight: bold;
-  padding: 0.25rem 0.75rem;
+.brand-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 0.5rem;
 }
-
+.branding {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(201, 168, 76, 0.1);
+  border: 1px solid rgba(201, 168, 76, 0.25);
+  padding: 0.35rem 1rem;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--sol);
+  margin-bottom: 2rem;
+}
+.branding::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--sol);
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
 .nav-link {
   color: white !important;
   transition: 0.3s;
+  font-weight: bold;
 }
 
 .nav-link:hover {
@@ -45,24 +71,33 @@ nav {
   background-repeat: no-repeat;
 }
 
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--sol);
+  display: block;
+  margin-bottom: 1rem;
+}
+
 .hero-title {
   font-family: "Cinzel", serif;
-    opacity: 0;
-    animation: fadeUp .8s ease forwards;
-    border-bottom:2px solid var(--sol);
-    display: inline-block;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+  border-bottom: 2px solid var(--sol);
+  display: inline-block;
 }
 
 .hero-copy {
-  font-family: "Cinzel", serif;
-   opacity: 0;
-  animation: fadeUp .8s ease .2s forwards;
+  font-family: "Playfair Display", serif;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.2s forwards;
 }
 
 .hero-desc {
-  font-family: "Inter", sans-serif !important;
-   opacity: 0;
-  animation: fadeUp .8s ease .4s forwards;
+  font-family: "Playfair Display", serif !important;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.4s forwards;
 }
 
 .btn.btn-custom {
@@ -87,9 +122,8 @@ nav {
 
 .hero-buttons {
   opacity: 0;
-  animation: fadeUp .8s ease .6s forwards;
+  animation: fadeUp 0.8s ease 0.6s forwards;
 }
-
 
 @keyframes fadeUp {
   from {
@@ -105,46 +139,82 @@ nav {
 
 .sec-title {
   font-family: "Cinzel", serif !important;
+  font-size: 45px;
 }
 .sec-desc {
-  font-family: "Inter", sans-serif !important;
+  font-family: "Playfair Display", serif !important;
   font-size: 15px;
+  color: #7e7575;
 }
 .navbar-collapse {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 .about {
-    background: var(--off);
+  background: var(--cinza);
 }
 
 .about-card {
-    background: var(--off);
-    border: 1px solid var(--cinza);
-    border-radius: 8px;
-    padding: 20px;
-    color: white;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    transition: all 0.3s ease-in-out;
+  background: var(--off);
+  border: 1px solid var(--cinza);
+  border-radius: 8px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
 }
 
 .about-card h3 {
-    font-family: "Cinzel", serif;
-    margin-bottom: 15px;
+  font-family: "Cinzel", serif;
+  margin-bottom: 15px;
 }
 .about-card p {
-    font-family: "Inter", sans-serif;
-    font-size: 14px;
-    line-height: 1.6;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
 }
 .about-icon {
-    font-size: 50px;
-    color: var(--sol);
+  font-size: 50px;
+  color: var(--sol);
 }
 
 .about-card:hover {
-  box-shadow: 0 10px 20px var(--cinza);
+  box-shadow: 0 10px 20px var(--off);
   transform: translateY(-5px);
   border-color: var(--sol);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 {
+  transition-delay: 0.1s;
+}
+.reveal-delay-2 {
+  transition-delay: 0.2s;
+}
+.reveal-delay-3 {
+  transition-delay: 0.3s;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
 }

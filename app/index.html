@@ -16,7 +16,9 @@
     <section id="home">
         <nav class="navbar navbar-expand-lg position-absolute w-100">
             <div class="container-fluid px-3">
-                <a class="navbar-brand fs-5" href="#">Imperial <span id="barber">Barber</span></a>
+                <div class="brand-container">
+                    <span class="branding">Imperial Barber</span>
+                </div>
                 <div class="collapse navbar-collapse justify-content-center" id="navbarScroll">
                     <ul class="navbar-nav gap-4 fs-6 d-flex gap-4" style="--bs-scroll-height: 100px;">
                         <li class="nav-item">
@@ -66,15 +68,16 @@
     <div class="fade-in">
         <section id="about" class="about py-5 align-items-center">
             <div class="container justify-content-center">
+                <span class="section-label text-center">Conheça</span>
                 <h2 class="sec-title text-white text-center fw-light">Sobre Nós</h2>
                 <div class="border-bottom border-warning mx-auto mb-4" style="width: 100px;"></div>
-                <p class="sec-desc text-center mb-4 text-white">Conheça a história da Imperial Barber, um importante estabelecimento de renovação.<br>
+                <p class="sec-desc text-center mb-4">Conheça a história da Imperial Barber, um importante estabelecimento de renovação.<br>
                     Venha você também fazer parte.</p>
             </div>
 
             <div class="container text-center mt-5">
               <div class="row g-4">
-                <div class="col-12 col-md-6 col-lg-3">
+                <div class="col-12 col-md-6 col-lg-3 reveal">
                     <div class="about-card">
                         <div class="about-icon"><i class="bi bi-clock-history fs-2"></i></div>
                         <div class="about-content">
@@ -83,7 +86,7 @@
                         </div>
                     </div>
                 </div>
-                     <div class="col-12 col-md-6 col-lg-3">
+                     <div class="col-12 col-md-6 col-lg-3 reveal reveal-delay-1">
                     <div class="about-card">
                         <div class="about-icon"><i class="bi bi-scissors fs-2"></i></div>
                         <div class="about-content">
@@ -92,7 +95,7 @@
                         </div>
                     </div>
                     </div>
-                     <div class="col-12 col-md-6 col-lg-3">
+                     <div class="col-12 col-md-6 col-lg-3 reveal reveal-delay-2">
                     <div class="about-card">
                         <div class="about-icon"><i class="bi bi-rocket fs-2"></i></div>
                         <div class="about-content">
@@ -101,7 +104,7 @@
                         </div>
                     </div>
                     </div>
-                     <div class="col-12 col-md-6 col-lg-3">
+                     <div class="col-12 col-md-6 col-lg-3 reveal reveal-delay-3">
                     <div class="about-card">
                         <div class="about-icon"><i class="bi bi-award-fill fs-2"></i></div>
                         <div class="about-content">
@@ -114,8 +117,13 @@
             </div>
         </section>
     </div>
-    
+
+    <div class="fade-in">
+        <section id="cuts"></section>        
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

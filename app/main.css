@@ -19,7 +19,6 @@ body {
 }
 nav {
   background: transparent;
-  font-family: "Lora", serif;
 }
 .brand-container {
   display: flex;
@@ -49,10 +48,23 @@ nav {
   border-radius: 50%;
   animation: pulse 1.5s infinite;
 }
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.2;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
 .nav-link {
   color: white !important;
   transition: 0.3s;
-  font-weight: bold;
+  font-weight: lighter;
 }
 
 .nav-link:hover {
@@ -156,7 +168,11 @@ nav {
 }
 
 .about-card {
-  background: var(--off);
+   background: linear-gradient(
+    180deg,
+    #1a1a1a,
+    #242424
+  );
   border: 1px solid var(--cinza);
   border-radius: 8px;
   padding: 20px;
@@ -183,6 +199,12 @@ nav {
   box-shadow: 0 10px 20px var(--off);
   transform: translateY(-5px);
   border-color: var(--sol);
+    background: linear-gradient(
+    135deg,
+    #111111 0%,
+    #1f1f1f 70%,
+    #3d3320 100%
+  );
 }
 
 .reveal {
@@ -217,4 +239,39 @@ nav {
 .fade-in.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+}
+.service-header h4 {
+  font-weight:500;
+  font-family: "Cinzel", serif;
+}
+.service-line {
+    flex: 1;
+    border-bottom: 1px solid #c9a84c;
+    margin: 0 15px;
+}
+.service-header span {
+    color: var(--sol);
+    font-weight: 700;
+}
+.service-item p {
+    color: #9ca3af;
+    margin-top: 2px;
+    font-size: 12px;
+}
+.service-item {
+    margin-bottom: 40px;
+}
+#services {
+  background:
+    linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.8)),
+    url("assets/section\ services.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top: 1px solid var(--sol);
 }

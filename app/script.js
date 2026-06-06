@@ -18,3 +18,21 @@ function animateOnScroll() {
 }
 
 window.addEventListener('scroll', animateOnScroll);
+
+const slider = document.getElementById("slider");
+const card = document.querySelector(".card-cut");
+
+const scrollAmount = card.offsetWidth + 25;
+document.querySelector(".next").addEventListener("click", () => {
+  slider.scrollBy({
+    left: scrollAmount,
+    behavior: "smooth"
+  });
+});
+
+document.querySelector(".prev").addEventListener("click", () => {
+  slider.scrollBy({
+    left: -scrollAmount,
+    behavior: "smooth"
+  });
+});

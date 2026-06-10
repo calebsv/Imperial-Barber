@@ -11,6 +11,10 @@
 
 body {
   background: var(--cinza);
+  overflow-x: hidden;
+}
+html {
+  overflow-x: hidden;
 }
 * {
   margin: 0;
@@ -163,6 +167,12 @@ nav {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
+}
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: static;
+    transform: none;
+  }
 }
 .about {
   background: var(--cinza);
@@ -351,6 +361,12 @@ nav {
   background: #d4af37;
   color: #111;
 }
+@media (max-width:576px) {
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
 
 .prev {
   left: -25px;
@@ -482,4 +498,5 @@ nav {
 .footer-inner a{
   text-decoration: none;
   font-weight: bolder;
+  color:var(--sol);
 }

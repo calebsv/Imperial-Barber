@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Uma barbearia visada com o único objetivo de moldar a autoestima do cliente.">
     <meta name="author" content="Caleb Lira">
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
     <title>Imperial Barber</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="main.css">
@@ -20,7 +21,7 @@
                     <span class="branding">Imperial Barber</span>
                 </div>
                 <div class="collapse navbar-collapse justify-content-center" id="navbarScroll">
-                    <ul class="navbar-nav gap-4 fs-6 d-flex gap-4" style="--bs-scroll-height: 100px;">
+                    <ul class="navbar-nav gap-4 fs-6 d-flex gap-4" style="--bs-scroll-height: 100px;" id="navLinks">
                         <li class="nav-item">
                             <a class="nav-link" href="#home">Inicio <i class="bi bi-house-door-fill"></i></a>
                         </li>
@@ -41,15 +42,15 @@
             </div>
         </nav>
 
-        <div class="container h-100">
+        <div class="container-fluid h-100">
             <div class="row h-100 align-items-center justify-content-center">
-                <div class="col-lg-6 text-white text-center">
+                <div class="col-12 col-lg-8 text-white text-center">
                     <p class="fs-2 text-light hero-title">Imperial Barber</p>
                     <h1 class="display-4 fw-bold hero-copy">Autoestima Renovada</h1>
                     <p class="fs-5 mt-4 hero-desc fw-light">Renove seu visual com quem entende de estilo masculino.</p>
 
                     <div class="mt-4 d-flex gap-3 justify-content-center hero-buttons">
-                        <a href="#contat" target="_self" class="btn btn-warning btn-custom fw-light text-dark">
+                        <a href="#contact" target="_self" class="btn btn-warning btn-custom fw-light text-dark">
                             Agendar Horário <i class="bi bi-calendar-check-fill"></i>
                         </a>
                         <button class="btn btn-outline-light btn-lg fw-light btn-custom">
@@ -57,9 +58,7 @@
                                     class="bi bi-arrow-right"></i></a>
                         </button>
                     </div>
-                    <div class="col-lg-6 text-center">
-                        <img src="" alt="" class="img-fluid">
-                    </div>
+                  
                 </div>
             </div>
         </div>
@@ -276,106 +275,90 @@
             </div>
         </section>
     </div>
-    
+
     <section id="contact" class="mt-5 d-flex align-items-center">
-          <div class="container">
-    <div class="row g-5 align-items-center mt-3">
+        <div class="container">
+            <div class="row g-5 align-items-center mt-3">
 
-      <div class="col-lg-5">
-        <div class="contact-info">
-          <span class="contact-subtitle">CONTATO</span>
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <span class="contact-subtitle">CONTATO</span>
 
-          <h2 class="contact-title">
-            Agende seu horário
-          </h2>
+                        <h2 class="contact-title">
+                            Agende seu horário
+                        </h2>
 
-          <p class="contact-text">
-            Entre em contato para agendar seu corte ou tirar dúvidas sobre nossos serviços.
-          </p>
+                        <p class="contact-text">
+                            Entre em contato para agendar seu corte ou tirar dúvidas sobre nossos serviços.
+                        </p>
 
-          <div class="info-item">
-            <h5><i class="bi bi-geo-alt"></i> Endereço</h5>
-            <p>Rua Exemplo, 123 - Fortaleza, CE</p>
-          </div>
+                        <div class="info-item">
+                            <h5><i class="bi bi-geo-alt"></i> Endereço</h5>
+                            <p>Rua Fulano de Tal, 123 - Fortaleza, CE</p>
+                        </div>
 
-          <div class="info-item">
-            <h5><i class="bi bi-telephone"></i> Telefone</h5>
-            <p>(85) 99999-9999</p>
-          </div>
+                        <div class="info-item">
+                            <h5><i class="bi bi-telephone"></i> Telefone</h5>
+                            <p>(85) 99999-9999</p>
+                        </div>
 
-          <div class="info-item">
-            <h5><i class="bi bi-envelope"></i> E-mail</h5>
-            <p>contato@barbearia.com</p>
-          </div>
+                        <div class="info-item">
+                            <h5><i class="bi bi-envelope"></i> E-mail</h5>
+                            <p>contato@barbearia.com</p>
+                        </div>
 
-          <div class="info-item">
-            <h5><i class="bi bi-clock"></i> Horário</h5>
-            <p>Seg - Sáb: 09h às 20h</p>
-          </div>
+                        <div class="info-item">
+                            <h5><i class="bi bi-clock"></i> Horário</h5>
+                            <p>Seg - Sáb: 09h às 20h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form class="contact-form">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Seu nome">
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Seu e-mail">
+                            </div>
+
+                            <div class="col-12">
+                                <input type="text" class="form-control" placeholder="Assunto">
+                            </div>
+
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5" placeholder="Sua mensagem"></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-gold">
+                                    Enviar Mensagem
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+            <div class="border-top w-full border-light mt-4"></div>
+            <p class="text-white text-center mt-3 footer-content">
+                <span class="footer-inner">
+                    Desenvolvido por
+                    <a href="https://github.com/calebsv">
+                        Caleb Lira
+                    </a>
+                </span>
+            </p>
+
         </div>
-      </div>
-
-      <div class="col-lg-7">
-        <form class="contact-form">
-
-          <div class="row g-3">
-
-            <div class="col-md-6">
-              <input
-                type="text"
-                class="form-control"
-                placeholder="Seu nome"
-              >
-            </div>
-
-            <div class="col-md-6">
-              <input
-                type="email"
-                class="form-control"
-                placeholder="Seu e-mail"
-              >
-            </div>
-
-            <div class="col-12">
-              <input
-                type="text"
-                class="form-control"
-                placeholder="Assunto"
-              >
-            </div>
-
-            <div class="col-12">
-              <textarea
-                class="form-control"
-                rows="5"
-                placeholder="Sua mensagem"
-              ></textarea>
-            </div>
-
-            <div class="col-12">
-              <button type="submit" class="btn btn-gold">
-                Enviar Mensagem
-              </button>
-            </div>
-
-          </div>
-
-        </form>
-
-      </div>
-
-    </div>
-   <div class="border-top w-full border-light mt-4"></div>
-   <p class="text-white text-center mt-3 footer-content">
-    <span class="footer-inner">
-  Desenvolvido por
-  <a href="https://github.com/calebsv">
-    Caleb Lira
-  </a>
-  </span>
-</p>
-
-  </div>
 
     </section>
 

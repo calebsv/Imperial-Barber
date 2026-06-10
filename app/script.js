@@ -36,3 +36,4 @@ document.querySelector(".prev").addEventListener("click", () => {
     behavior: "smooth"
   });
 });
+
